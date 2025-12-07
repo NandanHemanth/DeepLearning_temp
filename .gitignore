@@ -1,0 +1,45 @@
+# Dataset and data files
+data/
+*.csv
+*.h5
+*.hdf5
+
+# Model outputs and checkpoints
+outputs/
+*.pth
+*.pt
+*.pkl
+*.pickle
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+temp/
+dtemp/
+temp.pip-cache/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large files
+*.zip
+*.tar.gz
+*.rar

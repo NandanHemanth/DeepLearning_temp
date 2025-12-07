@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(nvcc:*)",
+      "Bash(nvidia-smi:*)",
+      "Bash(pip uninstall:*)",
+      "Bash(set TMPDIR=D:temp)",
+      "Bash(pip cache:*)",
+      "Bash(if [ -d \"data/COVID-19_Radiography_Dataset\" ])",
+      "Bash(then echo \"Dataset found!\")",
+      "Bash(else echo \"Dataset not found - needs to be downloaded\")",
+      "Bash(fi)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(git add:*)",
+      "Bash(if exist NUL del NUL)",
+      "Bash(rm:*)",
+      "Bash(git reset:*)",
+      "Bash(git gc:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
